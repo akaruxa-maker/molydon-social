@@ -71,3 +71,6 @@ slika s molydon.hr, logo je službeni Molydon logo.
 - **Felge:** samo PNG s prozirnom pozadinom (između krakova se vidi pozadina). Kataloške slike s bijelom pozadinom se ne koriste.
 - **Krovni nosači:** jedna objava tjedno, srijedom u 18:00.
 - **Auto dijelovi:** serija „servis prije zime” (katalog, kočnice, mali servis, brisači) — cijene ovise o vozilu pa se ističe dostava od 5,50 € i odabir marka → model → motor.
+
+## Pravilo
+- Svaka objava ide i na Facebook i na Instagram (zasebne -fb i -ig stavke u queue/).
