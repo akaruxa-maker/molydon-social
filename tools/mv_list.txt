@@ -1,0 +1,3 @@
+https://www.molydon.hr/image/catalog/skladistenje-vevor/18/ograda-600-kg-589-7-kg-11-9-m-280038-0.jpg	tools/src/mv-klizna.jpg
+https://www.molydon.hr/image/catalog/skladistenje-vevor/a5/motor-za-garazna-vrata-s-tihim-d9e1ec-0.jpg	tools/src/mv-garazna.jpg
+https://www.molydon.hr/image/catalog/skladistenje-vevor/9f/ograda-s-daljinskim-upravljanjem-300-kg-2-7-m-af9930-0.jpg	tools/src/mv-krilna.jpg
