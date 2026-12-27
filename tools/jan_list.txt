@@ -1,0 +1,9 @@
+https://www.avusracing.it/resources/_tmpimg/thumb_1920-900_Catalog_Category_AC-MB1_AC-MB1.jpg	tools/avus/ac-mb1-car.jpg
+https://www.avusracing.it/resources/_tmpimg/thumb_1000-1000_Catalog_Product_626723_AC-MB1-BP.jpg	tools/avus/ac-mb1-rim.jpg
+https://www.avusracing.it/resources/_tmpimg/thumb_1920-900_Catalog_Category_AC-V51_AC-V51.jpg	tools/avus/ac-v51-car.jpg
+https://www.avusracing.it/resources/_tmpimg/thumb_1000-1000_Catalog_Product_626864_AC-V51-BP.jpg	tools/avus/ac-v51-rim.jpg
+https://www.avusracing.it/resources/_tmpimg/thumb_1920-900_Catalog_Category_AC-V61_AC-V61.jpg	tools/avus/ac-v61-car.jpg
+https://www.avusracing.it/resources/_tmpimg/thumb_1000-1000_Catalog_Product_627081_AC-V61-BP.jpg	tools/avus/ac-v61-rim.jpg
+https://www.molydon.hr/image/cache/catalog/auto-oprema-vevor/b7/punjac-akumulatora-s-dizelskim-motorom-12-v-10-a8a636-0-1200x630.jpg	tools/src/jan-booster.jpg
+https://www.molydon.hr/image/cache/catalog/2209-1200x630.jpg	tools/src/jan-metlica.jpg
+https://www.molydon.hr/image/cache/catalog/prodfolder/PAN0240-PAT%5B1%5D-1200x630.JPG	tools/src/jan-antifriz.jpg
